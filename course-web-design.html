@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Design Crash Course - Tech Educa</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+  integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+  crossorigin="anonymous"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+     <nav>
+        <a href="index.html"><img src="images/logo.svg" alt=""></a>
+        <div class="navigation">
+            <ul>
+                <i id="menu-close" class="fa-solid fa-xmark"></i>
+                <li><a  href="index.html">Home</a></li>
+                <li><a  href="about.html">About</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a class="active" href="course.html">Courses</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="index.html#login" id="login-link">Login</a></li>
+            </ul>
+            <div class="dark-mode-toggle">
+                <i class="fa-solid fa-moon" id="dark-mode-icon"></i>
+            </div>
+            <img class="menu-btn" src="images/menu.png" alt="">
+        </div>
+     </nav>
+
+     <section id="about-home">
+        <h2> Web Design Crash Course</h2>
+     </section>
+     <section id="course-inner">
+        <div class="overview"> 
+            <img class="course-img" src="images/c4.jpg" alt="">
+            <div class="course-head">
+                <div class="c-name">
+                    <h2>Web Design Crash Course</h2>
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                    </div>
+                    <p>Design effective, user-centered websites. Learn visual hierarchy, typography, color, spacing, and how to wireframe and prototype responsive layouts.</p>
+                </div>
+                <span>$49.99</span>
+            </div>
+            <h3>Instructor</h3>
+            <div class="tutor">
+                <img src="images/pro4.webp" alt="">
+                <div class="tutor-det">
+                    <h5>Casey Lee</h5>
+                    <p>Product Designer</p>
+                </div>
+            </div>
+            <hr>
+            <h3>Course Overview</h3>
+            <p>Go from blank page to polished design. We’ll take a practical look at layout systems, grid, whitespace, and designing components that scale across pages.</p>
+            <hr>
+            <h3>What you'll learn</h3>
+            <div class="learn">
+                <p><i class="fa-solid fa-circle-check"></i> Design principles and heuristics</p>
+                <p><i class="fa-solid fa-circle-check"></i> Wireframing and prototyping workflow</p>
+                <p><i class="fa-solid fa-circle-check"></i> Color, contrast, and typography</p>
+                <p><i class="fa-solid fa-circle-check"></i> Responsive, component-based layouts</p>
+                <p><i class="fa-solid fa-circle-check"></i> Handoff basics for devs</p>
+            </div>
+        </div>
+        <div class="enroll">
+              <h3>This Course includes:</h3>
+              <p> <i class="fa-solid fa-video"></i>  18 hours video</p> 
+              <p> <i class="fa-solid fa-newspaper"></i> 20 articles </p> 
+              <p> <i class="fa-solid fa-cloud"></i> Downloadable resources</p> 
+              <p> <i class="fa-solid fa-infinity"></i> Full lifetime access </p> 
+              <p> <i class="fa-solid fa-mobile"></i>Access on mobile and TV </p> 
+              <p> <i class="fa-solid fa-award"></i>  Certificate of completion </p> 
+              <div class="enroll-btn">
+                   <a class="blue" href="#"> Enroll Course</a>
+               </div>
+        </div>
+      </section>  
+
+    <footer>
+        <div class="footer-col">
+            <h3> Top Products </h3>
+            <li>Manage Reptation</li>
+            <li>Power Tools</li>
+            <li>Managed Website </li>
+            <li> Marketing Service </li>
+        </div>
+        <div class="footer-col">
+            <h3> Quick Links</h3>
+            <li>Jobs</li>
+            <li>Brand Assets</li>
+            <li>Investors Relations</li>
+            <li>Terms of Service </li>
+        </div>
+        <div class="footer-col">
+            <h3> Features </h3>
+            <li>Manage Reptation</li>
+            <li>Power Tools</li>
+            <li>Managed Website </li>
+            <li> Marketing Service </li>
+        </div>
+        <div class="footer-col">
+            <h3>Resources</h3>
+            <li>Guides</li>
+            <li>Research</li>
+            <li>Experts</li>
+            <li> Marketing Service</li>
+        </div>
+
+        <div class="footer-col">
+            <h3>Newsletter</h3>
+            <p> You can trust us. we only send promos offers,  </p>
+            <div class="subscribe">
+                <input type="text" placeholder="Your Email address">
+                <a href="#" class="yellow">SUBSCRIBE</a>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p> Copyright <i class="fa-solid fa-copyright"></i>2021 All rights reserved | This template is made by Tech2etc</p>
+            <div class="pro-links">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin"></i>
+            </div>   
+        </div>
+    </footer>
+
+    <script>
+        $('.menu-btn').click (function(){
+            $('nav .navigation ul') .addClass('active')
+        }); 
+        $('#menu-close').click (function(){
+            $('nav .navigation ul') .removeClass('active')
+        });
+
+    </script>
+
+</body>
+</html>
+
+
